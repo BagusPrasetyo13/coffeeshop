@@ -1,0 +1,6 @@
+display flex = untuk mengatur, menyelaraskan, dan mendistribusikan ruang di antara item dalam container
+justify content = mengatur jarak kiri kanan / horizontal
+align items = mengatur jarak atas bawah / vertikal
+::after = 
+jika ingin menggunakan justify-content dan align-items maka
+harus ada property flex. (display: flex)
